@@ -1,0 +1,15 @@
+# SQLite database files
+*.db
+*.db-wal
+*.db-shm
+
+# Runtime / user settings
+settings.json
+__pycache__/
+*.pyc
+node_modules/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.log

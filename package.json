@@ -1,0 +1,11 @@
+{
+  "name": "agy-token-board",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Minimal local-first Token & Cache tracker plugin for Antigravity with optional self-hosted leaderboard.",
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "agy-token-board",
+  "displayName": "Token Board",
+  "version": "0.1.0",
+  "description": "Minimal Apple-style local token & cache hit-rate tracker for Antigravity, with optional self-hosted leaderboard sync (zero chat content uploaded).",
+  "logo": "assets/logo.svg",
+  "author": "sms",
+  "suggestedPrompts": [
+    "Show my cumulative token usage and cache hit rate",
+    "Explain how to sync my laptop and desktop to the Raspberry Pi board",
+    "Check which model gave me the highest cache hit rate"
+  ]
+}
