@@ -49,8 +49,12 @@ curl -fsSL https://raw.githubusercontent.com/GCUSMS-AI-ProJect/agy-token-board/m
 - **极简自建榜服务端**：`server/server.py` 仅使用 Python 自带 `http.server` + `sqlite3`（WAL 模式），零第三方依赖，可轻松部署在树莓派 / NAS / 小 VPS。
 - **多设备合并**：笔记本与台式机填写相同 `userId`、不同 `deviceId`，自动汇总到同一行并显示设备数。
 
-## 自建排行榜（可选）
-在树莓派 / Linux 主机上：
+## 自建排行榜（可选，两种方案）
+
+### 方案 A：Cloudflare Workers + D1（推荐，免费 24h 在线 / 全球加速 / 外网可用）
+无需 VPS、无需域名、不依赖家里设备开机，详见 [server/cloudflare-worker/README.md](server/cloudflare-worker/README.md)。
+
+### 方案 B：树莓派 / Linux 本机（零依赖，仅局域网或 Tailscale）
 ```bash
 mkdir -p ~/token-board
 cp server/server.py server/index.html ~/token-board/
@@ -72,7 +76,8 @@ agy-token-board/
 ├── sidecars/token_board/          # 侧边栏插件（本地统计 + 可选同步 + 苹果风 UI）
 ├── server/
 │   ├── server.py                  # 零依赖排行榜服务端 (Python 3 + SQLite WAL)
-│   └── index.html                 # 极简排行榜网页（自动适配深浅色）
+│   ├── index.html                 # 极简排行榜网页（自动适配深浅色）
+│   └── cloudflare-worker/         # Cloudflare Workers + D1 免费公网版
 └── scripts/
     └── sync_tokens.ps1            # Windows 独立同步脚本（未装插件的设备也可用）
 ```
